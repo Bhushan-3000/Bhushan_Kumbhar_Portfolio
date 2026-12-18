@@ -1,12 +1,35 @@
 @import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
 
-
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
   font-family: "Comfortaa", sans-serif;
+}
+
+/* Global Sleek Cloud/DevOps Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030712; /* matches your obsidian background */
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(34, 211, 238, 0.25); /* subtle cyan */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.55); /* brighter cyan on hover */
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(34, 211, 238, 0.25) #030712;
 }
